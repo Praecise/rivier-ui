@@ -217,7 +217,7 @@ export function Transcript({ className, cues, time, media, onSeek, times = true,
               data-slot="transcript-cue"
               aria-current={index === current ? "true" : undefined}
               onClick={() => (onSeek ?? context?.actions.seek)?.(cue.start)}
-              className="flex min-h-8 w-full items-baseline gap-3 rounded-control border-s-2 border-transparent px-2 py-1.5 text-start text-sm text-muted-foreground transition-colors duration-instant ease-out hover:bg-accent hover:text-foreground aria-[current=true]:border-primary aria-[current=true]:bg-highlight-soft aria-[current=true]:font-medium aria-[current=true]:text-foreground motion-reduce:transition-none pointer-coarse:min-h-(--control-h)"
+              className="flex min-h-8 w-full items-baseline gap-3 rounded-control px-2 py-1.5 text-start text-sm text-muted-foreground transition-colors duration-instant ease-out hover:bg-accent hover:text-foreground aria-[current=true]:bg-highlight-soft aria-[current=true]:font-medium aria-[current=true]:text-foreground motion-reduce:transition-none pointer-coarse:min-h-(--control-h)"
             >
               {times ? (
                 <span data-slot="transcript-time" className="shrink-0 text-xs tabular-nums">
