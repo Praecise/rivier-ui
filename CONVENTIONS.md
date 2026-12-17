@@ -63,6 +63,9 @@ readable by an assistant. `registry/ui/button.tsx` and `registry/ui/card.tsx` ar
 - Responsive by default: works from 320px wide; touch targets at least 40px; no fixed widths that overflow.
   Use container queries (`@container`, `@md:`) where a component's layout depends on its own width.
 - Right-to-left safe: logical utilities (`ps-`, `pe-`, `ms-`, `me-`, `start-`, `end-`, `text-start`).
+- No border on one side only: no start-edge (or left) bar on a card, notice, quote, list row or tab
+  (`border-s-*`, `border-l-*`, `border-inline-start`). A border is a hairline all round, or none. A current or
+  selected item is shown by its fill, its weight or its words.
 
 ## Behaviour and accessibility
 
